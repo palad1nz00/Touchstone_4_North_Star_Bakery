@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <img src="bakery-logo.png" alt="North Star Bakery emblem logo featuring a wheat stalk and star" width="150">
+                <h1>North Star Bakery</h1>
+            </div>
+            <nav aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Fresh from the Oven to Your Table</h2>
+                <p>Welcome to North Star Bakery, your neighborhood spot for warm, handmade breads, flaky pastries, and custom celebration cakes. Whether you are grabbing a morning croissant on your commute or picking up sourdough for family dinner, everything here is baked from scratch every single morning.</p>
+                <a href="products.html" class="btn">Explore Our Menu</a>
+            </div>
+            <img src="bakery-storefront.png" alt="Exterior brick storefront of North Star Bakery with warm lighting and display windows" class="hero-img">
+        </section>
+
+        <div class="grid-two-col">
+            <section class="card">
+                <h2>What We Are Known For</h2>
+                <p>We take pride in slow-fermented sourdough loaves, rich laminated butter pastries, and custom cakes made with real local ingredients and zero shortcuts. Our neighbors know they can count on crisp crusts, soft centers, and friendly counter service every time they walk through the door.</p>
+            </section>
+
+            <section class="card">
+                <h2>Hours and Location</h2>
+                <p><strong>Address:</strong> 412 North Main Street, Riverview Neighborhood</p>
+                <p><strong>Hours:</strong> Tuesday – Saturday: 6:30 AM – 5:00 PM<br>Sunday: 7:30 AM – 2:00 PM<br>Closed Mondays</p>
+            </section>
+        </div>
+
+        <section class="card featured-box">
+            <div class="featured-text">
+                <h2>Featured Item of the Week: Maple Pecan Brioche</h2>
+                <p>This week we are highlighting our golden Maple Pecan Brioche, brushed with pure local maple glaze and topped with toasted pecans right out of the deck oven.</p>
+            </div>
+            <picture>
+                <source media="(min-width: 768px)" srcset="bakery-feature-large.png">
+                <img src="bakery-feature-small.png" alt="Close-up of freshly glazed Maple Pecan Brioche rolls cooling on a wire rack">
+            </picture>
+        </section>
+
+        <section class="card">
+            <h2>A Quick Hello from Our Kitchen</h2>
+            <p>Listen to a brief welcome message from our head baker about what is coming out of the ovens this morning.</p>
+            <audio controls>
+                <source src="bakery-welcome.mp3" type="audio/mpeg">
+                Your browser does not support the audio element. Welcome to North Star Bakery! Stop by early for fresh sourdough, warm pastries, or place a custom pre-order through our contact page.
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 North Star Bakery. Handmade daily in our neighborhood kitchen.</p>
+    </footer>
+</body>
+</html>

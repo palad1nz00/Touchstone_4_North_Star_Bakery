@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <img src="bakery-logo.png" alt="North Star Bakery emblem logo featuring a wheat stalk and star" width="150">
+                <h1>Our Baked Goods</h1>
+            </div>
+            <nav aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Browse &amp; Build Your Pre-Order Box</h2>
+            <p>Filter our daily menu by category and add items to build a custom pre-order list. Your selections save automatically in your browser.</p>
+            <div class="filter-bar" role="group" aria-label="Filter baked goods by category">
+                <button type="button" class="filter-btn active" data-category="all">All Items</button>
+                <button type="button" class="filter-btn" data-category="breads">Breads</button>
+                <button type="button" class="filter-btn" data-category="pastries">Pastries</button>
+                <button type="button" class="filter-btn" data-category="cakes">Cakes</button>
+            </div>
+            <div class="preorder-box" aria-live="polite">
+                <h3>Your Pre-Order Box (<span id="preorder-count">0</span> items)</h3>
+                <ul id="preorder-list" class="preorder-list">
+                    <li class="empty-msg">Your pre-order box is currently empty. Add items from the menu below.</li>
+                </ul>
+                <p id="preorder-total" class="preorder-total">Estimated Total: $0.00</p>
+                <div class="preorder-actions">
+                    <a href="contact.html" id="send-to-form-btn" class="btn">Send Items to Pre-Order Form</a>
+                    <button type="button" id="clear-box-btn" class="btn btn-secondary">Clear Box</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="card product-category" data-category="breads">
+            <h2>Signature Sourdough &amp; Artisan Breads</h2>
+            <div class="product-row">
+                <figure>
+                    <img src="bakery-signature-loaf.png" alt="Scored and crusty round artisan sourdough loaf dusted with flour on a wooden board">
+                    <figcaption>Our Signature Country Sourdough Loaf, naturally leavened for 24 hours for a blistered crust and tangy crumb.</figcaption>
+                </figure>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item-info"><strong>Signature Country Sourdough ($7.50 – $9.00):</strong> Classic hearth-baked sourdough with a crisp crust and chewy interior.</div>
+                        <button type="button" class="btn btn-small add-item-btn" data-id="sourdough">Add to Pre-Order</button>
+                    </li>
+                    <li>
+                        <div class="menu-item-info"><strong>Seeded Multigrain Boule ($8.00 – $9.50):</strong> Whole wheat dough loaded with toasted sunflower, flax, and sesame seeds.</div>
+                        <button type="button" class="btn btn-small add-item-btn" data-id="multigrain">Add to Pre-Order</button>
+                    </li>
+                    <li>
+                        <div class="menu-item-info"><strong>Rosemary Sea Salt Focaccia ($6.50 – $12.00):</strong> Olive oil-rich flatbread topped with fresh garden rosemary and flaky sea salt.</div>
+                        <button type="button" class="btn btn-small add-item-btn" data-id="focaccia">Add to Pre-Order</button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card product-category" data-category="pastries">
+            <h2>Morning Pastries</h2>
+            <div class="product-row">
+                <img src="bakery-bread.png" alt="Assortment of freshly baked artisan breads and golden pastries arranged on a bakery counter" class="product-img">
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item-info"><strong>Classic Butter Croissant ($3.75 – $4.50):</strong> Flaky, 27-layer French-style pastry made with cultured local butter.</div>
+                        <button type="button" class="btn btn-small add-item-btn" data-id="croissant">Add to Pre-Order</button>
+                    </li>
+                    <li>
+                        <div class="menu-item-info"><strong>Cinnamon Cardamom Knot ($4.25 – $5.00):</strong> Soft braided brioche twisted with brown sugar, Ceylon cinnamon, and ground cardamom.</div>
+                        <button type="button" class="btn btn-small add-item-btn" data-id="knot">Add to Pre-Order</button>
+                    </li>
+                    <li>
+                        <div class="menu-item-info"><strong>Seasonal Fruit Danish ($4.50 – $5.50):</strong> Crisp puff pastry filled with vanilla bean custard and orchard berries.</div>
+                        <button type="button" class="btn btn-small add-item-btn" data-id="danish">Add to Pre-Order</button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card product-category" data-category="cakes">
+            <h2>Custom &amp; Celebration Cakes</h2>
+            <p>Planning a birthday, anniversary, or neighborhood gathering? We bake custom layer cakes to order with 48 hours notice.</p>
+            <ul class="menu-list">
+                <li>
+                    <div class="menu-item-info"><strong>Vanilla Bean &amp; Berry Layer Cake ($38.00 – $65.00):</strong> Three layers of moist vanilla sponge with whipped mascarpone and fresh berries.</div>
+                    <button type="button" class="btn btn-small add-item-btn" data-id="vanilla-cake">Add to Pre-Order</button>
+                </li>
+                <li>
+                    <div class="menu-item-info"><strong>Dark Chocolate Espresso Cake ($42.00 – $70.00):</strong> Rich cocoa cake layered with silky dark chocolate ganache.</div>
+                    <button type="button" class="btn btn-small add-item-btn" data-id="chocolate-cake">Add to Pre-Order</button>
+                </li>
+                <li>
+                    <div class="menu-item-info"><strong>Lemon Elderflower Celebration Cake ($40.00 – $68.00):</strong> Bright citrus sponge paired with light elderflower Swiss meringue buttercream.</div>
+                    <button type="button" class="btn btn-small add-item-btn" data-id="lemon-cake">Add to Pre-Order</button>
+                </li>
+            </ul>
+            <p class="cta-banner">Ready to reserve loaves or request a custom cake? Head over to our <a href="contact.html">Contact &amp; Pre-Orders page</a> to submit your request.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 North Star Bakery. Handmade daily in our neighborhood kitchen.</p>
+    </footer>
+</body>
+</html>
